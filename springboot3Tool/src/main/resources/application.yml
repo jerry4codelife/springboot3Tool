@@ -1,0 +1,68 @@
+spring:
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  datasource:
+    url: jdbc:mysql://host.docker.internal:3306/Drink
+#    url:  jdbc:mysql://localhost:3306/Drink
+    username: root
+    password: password
+line:
+  #Line Message API
+  channel-access-token: z7N9lOa7WT+GLZ+UepQHRk3zWfHmFaAZQjVf1h8J2FREAOP3zOdvUqmCBErHRygP8pgp/4T4GeYz5UrfqranjgfewbAayUxKfvziePIjVNxqgMIUipyQnXx00RhPe9B5D6Kc7FMB1ZRDQe3WrCOFDgdB04t89/1O/w1cDnyilFU=
+  #Line Login
+  login:
+    channel-id: 2008811917
+    channel-secret: 08dc770f8c51dc207db51f67b9986ac1
+    redirect-uri: http://localhost:8080/line/callback
+#server:
+  
+#spring:
+#  config:  
+#    activate:
+#      on-profile: dev
+#---
+#spring:
+#  config:
+#    active:
+#      on-profile: prod
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/Drink
+#    username: root
+#    password: password
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#  security:
+#    user:
+#      name: root
+#      password: password
+#---
+
+#spring:
+#  config:
+#    active:
+#      on-profile: prod
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/store
+#    username: root
+#    password: password
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#---
+#
+#spring:
+#  config:
+#    active:
+#      on-profile: test
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/Book
+#    username: root
+#    password: password
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#  
+
+#  thymeleaf:
+#    cache: false
+#    prefix: classpath:/templates/drink/
+#    suffix: .html
+#    encoding: UTF-8
